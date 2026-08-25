@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>マイ・スロットゲーム</title>
+  <style>
+    body { text-align: center; font-family: sans-serif; padding-top: 50px; background: #f0f2f5; }
+    #slot { font-size: 80px; margin: 20px; }
+    button { font-size: 20px; padding: 10px 30px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 5px; }
+    button:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <h1>🎰 スロットゲーム</h1>
+  <div id="slot">❓ ❓ ❓</div>
+  <button onclick="spin()">スタート！</button>
+
+  <script>
+    const icons = ['🍎', '🍋', '7️⃣', '🔔', '💎'];
+    function spin() {
+      const a = icons[Math.floor(Math.random() * icons.length)];
+      const b = icons[Math.floor(Math.random() * icons.length)];
+      const c = icons[Math.floor(Math.random() * icons.length)];
+      document.getElementById('slot').innerText = `${a} ${b} ${c}`;
+    }
+  </script>
+</body>
+</html>
